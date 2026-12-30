@@ -105,3 +105,6 @@ tests/              restart and persistence test
 - No slash commands: check `DEV_GUILD_ID` and the invite scopes, then reload
   Discord with Ctrl+R.
 - Moderation refused: check the bot's permissions and role position.
+
+## Members
+- Markee Mandalaza
